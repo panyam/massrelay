@@ -2,10 +2,9 @@ name: Publish npm
 
 # Publishes ts/ as @panyam/massrelay when a release tag is pushed, through
 # panyam/ci-actions' shared workflow, which uses npm trusted publishing (no token).
-# The Go module and the TS package share one version (CAPABILITIES.md's
-# "## Version"), and scripts/check-versions.sh fails the run when the tag,
-# CAPABILITIES.md or ts/package.json disagree. Run it by
-# hand (workflow_dispatch, ref = an existing tag) to publish an older tag.
+# The Go module and the TS package share one version, and
+# scripts/check-versions.sh fails the run when the tag and ts/package.json
+# disagree. Run it by hand (workflow_dispatch, ref = an existing tag) to publish an older tag.
 #
 # npm side, once:
 #   npm trust github @panyam/massrelay --repo panyam/massrelay --file publish-npm.yml --allow-publish
