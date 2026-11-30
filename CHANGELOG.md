@@ -4,6 +4,19 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.3.9] - 2026-11-30
+
+This release only moves dependencies. Nothing in massrelay's own code changed since v0.3.8. It picks up the newer oneauth and servicekit, so the Go module and `@panyam/massrelay` stay in step with them.
+
+### Dependencies
+
+- go.mod: `github.com/panyam/oneauth` goes from v0.3.18 to v0.3.26. The relay uses only `apiauth` and `keys`, and the changes in this range are outside those packages.
+- go.mod: `github.com/panyam/servicekit` goes from v0.2.5 to v0.2.8.
+- go.mod: `github.com/panyam/gocurrent` goes from v0.1.3 to v0.1.4.
+- ts/package.json: `@panyam/servicekit-client` moves to v0.2.8.
+
+Full notes: [docs/releases/v0.3.9.md](docs/releases/v0.3.9.md)
+
 ## [Unreleased]
 
 ## [0.3.8] - 2026-11-22
