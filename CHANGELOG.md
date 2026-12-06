@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.3.11] - 2026-12-06
+
+This release only moves dependencies.
+
+### Dependencies
+
+- github.com/panyam/goutils v0.1.16 -> v0.1.17
+- github.com/panyam/oneauth v0.3.26 -> v0.3.29
+- github.com/panyam/servicekit v0.2.8 -> v0.2.9
+
+Full notes: [docs/releases/v0.3.11.md](docs/releases/v0.3.11.md)
+
 ## [v0.3.10] - 2026-11-30
 
 This release publishes `@panyam/massrelay` to npm. The v0.3.9 publish never ran: its version check read CAPABILITIES.md, which the release did not bump. massrelay's own code is the same as in v0.3.8.
