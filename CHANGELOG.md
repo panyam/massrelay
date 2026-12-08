@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.3.12] - 2026-12-08
+
+This release only moves massrelay onto oneauth v0.3.30.
+
+### Dependencies
+
+- github.com/panyam/oneauth v0.3.29 -> v0.3.30
+
+Full notes: [docs/releases/v0.3.12.md](docs/releases/v0.3.12.md)
+
 ## [v0.3.11] - 2026-12-06
 
 This release only moves dependencies.
