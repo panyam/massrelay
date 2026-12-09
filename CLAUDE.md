@@ -48,7 +48,7 @@ make prod-logs       # tail logs
 
 The Go module and `@panyam/massrelay` share one version. A release sets it in `ts/package.json`, and `scripts/check-versions.sh` fails the publish when the tag says otherwise. Pushing tag `vX.Y.Z` runs `publish-npm.yml`, which tests and then calls servicekit's shared `npm-publish.yml` (npm trusted publishing, no token). Manual fallback: `cd ts && rm -rf dist && pnpm run build && pnpm run check:pack && npm publish --access public --otp=<code>`.
 
-Before tagging, ask whether a client one release back still works against this relay. A new event field broke v0.3.3 clients until #71 caught it before release (see Known Gotchas). `ts/interop/compat.interop.ts` checks the published v0.3.3 client in CI. A release that adds wire fields gets a `docs/releases/vX.Y.Z.md` write-up, which is also the GitHub Release body. A small patch reuses its CHANGELOG entry instead. Additive features have gone out as patch bumps (v0.3.4 to v0.3.6).
+Before tagging, ask whether a client one release back still works against this relay. A new event field broke v0.3.3 clients until #71 caught it before release (see Known Gotchas). `ts/interop/compat.interop.ts` checks the published v0.3.3 client on each release, in `interop.yml` and before the npm publish. A release that adds wire fields gets a `docs/releases/vX.Y.Z.md` write-up, which is also the GitHub Release body. A small patch reuses its CHANGELOG entry instead. Additive features have gone out as patch bumps (v0.3.4 to v0.3.6).
 
 ## Proto Regeneration
 
@@ -133,7 +133,7 @@ For Caddyfile-only changes, `docker compose restart caddy` (not just `up -d`).
 
 ## Issues and missions
 
-No active mission, by choice: massrelay waits until mcpkit or a deployment turns up the next gap. #72 (`make exercise-revoke`, an admin deny ends a user's open connections) closed on 2026-11-08. Earlier: #68 (`make exercise-prod`, the three exercises through the `make prod-up` stack) closed on 2026-11-08, #66 (`make exercise-token-refresh`) the same day, #53 (`make exercise-auth`) on 2026-10-25 and #54 (`make exercise-reconnect`) on 2026-10-24. All four exercises run in CI. `~/.claude/skills/retriage/queue.sh` prints the queue. A new issue gets a `P0`–`P3` label when it's filed, plus either a mission link (blocked-by, and the `mission_<slug>` label) or `waiting` with its trigger in the body.
+No active mission, by choice: massrelay waits until mcpkit or a deployment turns up the next gap. #72 (`make exercise-revoke`, an admin deny ends a user's open connections) closed on 2026-11-08. Earlier: #68 (`make exercise-prod`, the three exercises through the `make prod-up` stack) closed on 2026-11-08, #66 (`make exercise-token-refresh`) the same day, #53 (`make exercise-auth`) on 2026-10-25 and #54 (`make exercise-reconnect`) on 2026-10-24. All four exercises run on each release (`interop.yml`). `~/.claude/skills/retriage/queue.sh` prints the queue. A new issue gets a `P0`–`P3` label when it's filed, plus either a mission link (blocked-by, and the `mission_<slug>` label) or `waiting` with its trigger in the body.
 
 ## Code Conventions
 
