@@ -170,14 +170,14 @@ importers:
         specifier: ^2.11.0
         version: 2.16.0
       '@panyam/servicekit-client':
-        specifier: ^0.2.9
-        version: 0.2.9
+        specifier: ^0.2.10
+        version: 0.2.10
       '@types/node':
         specifier: ^22.20.5
         version: 22.20.5
       massrelay-v033:
         specifier: npm:@panyam/massrelay@0.3.3
-        version: '@panyam/massrelay@0.3.3(@bufbuild/protobuf@2.16.0)(@panyam/servicekit-client@0.2.9)'
+        version: '@panyam/massrelay@0.3.3(@bufbuild/protobuf@2.16.0)(@panyam/servicekit-client@0.2.10)'
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -202,8 +202,8 @@ packages:
       '@bufbuild/protobuf': ^2.0.0
       '@panyam/servicekit-client': ^0.0.7 || ^0.1.9 || ^0.2.0
 
-  '@panyam/servicekit-client@0.2.9':
-    resolution: {integrity: sha512-vH+nNzCPLPZQNfMydtbGEItyotxg+qR14FODhvpqjK+nn0GuK6RHpNfS1/KqRkIBHPSYf58aQbr6M1YFD39YsA==}
+  '@panyam/servicekit-client@0.2.10':
+    resolution: {integrity: sha512-UmjpCiDJim8NJXVrEl4mDR0uHCmUEX3880h7oHIih8vBdc3i9Xq9YhaUgcdkMxqG4wvRjsJ1hHP2Svw/W3S7Xg==}
     engines: {node: '>=16.0.0'}
 
   '@rolldown/binding-android-arm-eabi@1.2.15':
@@ -626,12 +626,12 @@ snapshots:
 
   '@oxc-project/types@0.155.0': {}
 
-  '@panyam/massrelay@0.3.3(@bufbuild/protobuf@2.16.0)(@panyam/servicekit-client@0.2.9)':
+  '@panyam/massrelay@0.3.3(@bufbuild/protobuf@2.16.0)(@panyam/servicekit-client@0.2.10)':
     dependencies:
       '@bufbuild/protobuf': 2.16.0
-      '@panyam/servicekit-client': 0.2.9
+      '@panyam/servicekit-client': 0.2.10
 
-  '@panyam/servicekit-client@0.2.9': {}
+  '@panyam/servicekit-client@0.2.10': {}
 
   '@rolldown/binding-android-arm-eabi@1.2.15':
     optional: true
