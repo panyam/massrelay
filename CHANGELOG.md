@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.3.14] - 2026-12-09
+
+A dependency-only release that picks up new versions of its dependencies.
+
+Dependencies
+- github.com/panyam/oneauth v0.4.0 -> v0.4.1
+- @panyam/servicekit-client ^0.2.9 -> v0.2.10
+
+Full notes: [docs/releases/v0.3.14.md](docs/releases/v0.3.14.md)
+
 ## [v0.3.13] - 2026-12-09
 
 A dependency-only release that picks up new versions of its dependencies.
