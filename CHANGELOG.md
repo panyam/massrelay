@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.3.13] - 2026-12-09
+
+A dependency-only release that picks up new versions of its dependencies.
+
+Dependencies
+- github.com/panyam/gocurrent v0.1.4 -> v0.1.5
+- github.com/panyam/oneauth v0.3.30 -> v0.4.0 (a pre-1.0 minor jump)
+- github.com/panyam/servicekit v0.2.9 -> v0.2.10
+- @panyam/servicekit-client ^0.2.9 -> v0.2.10
+
+Full notes: [docs/releases/v0.3.13.md](docs/releases/v0.3.13.md)
+
 ## [v0.3.12] - 2026-12-08
 
 This release only moves massrelay onto oneauth v0.3.30.
