@@ -1,4 +1,3 @@
-
 tests: test-go test-ts
 
 test-go:
@@ -6,6 +5,16 @@ test-go:
 
 test-ts:
 	cd ts && pnpm test
+
+# CI (panyam/ci-actions local-ci). Each job in .github/workflows/ci.yml runs one ci-<group>;
+# make ci runs them all (scripts/ci.sh).
+.PHONY: ci ci-go ci-ts hooks
+ci:
+	scripts/ci.sh all
+ci-go ci-ts:
+	scripts/ci.sh $(@:ci-%=%)
+hooks:
+	scripts/local-ci install-hook
 
 # TS client against the real relay binary (needs Go and Node 22+)
 test-interop:
