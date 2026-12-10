@@ -9,8 +9,12 @@ go test ./...
 # TypeScript tests
 cd ts && pnpm test
 
-# All tests (pre-push hook runs this)
+# All tests
 make tests
+
+# All of CI (scripts/ci.sh); ci.yml's jobs set up tools and run make ci-go, ci-ts
+make ci
+make hooks   # local-ci's pre-push hook (panyam/ci-actions)
 
 # TS client against the real relay binary (Go + Node 22+)
 make test-interop

@@ -1,3 +1,4 @@
+# local-ci: github-only. The interop suite and exercises run on each published release.
 name: Interop
 
 # The interop suite, the mission exercises, and the exercises through the prod-up stack, on each

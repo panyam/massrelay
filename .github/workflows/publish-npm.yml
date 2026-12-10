@@ -1,3 +1,4 @@
+# local-ci: github-only. npm trusted publishing needs GitHub's OIDC token, on each tag.
 name: Publish npm
 
 # Publishes ts/ as @panyam/massrelay when a release tag is pushed, through

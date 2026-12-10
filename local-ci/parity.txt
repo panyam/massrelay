@@ -1,0 +1,2 @@
+# old command -> where it went, or why it's gone
+../scripts/check-versions.sh -> scripts/ci.sh ts, as scripts/check-versions.sh from the repo root
