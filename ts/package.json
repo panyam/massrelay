@@ -1,6 +1,6 @@
 {
   "name": "@panyam/massrelay",
-  "version": "0.3.18",
+  "version": "0.3.19",
   "description": "Browser client and protobuf models for the massrelay WebSocket relay",
   "repository": {
     "type": "git",
