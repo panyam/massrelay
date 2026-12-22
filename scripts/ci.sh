@@ -41,6 +41,7 @@ run_group() {
       ;;
     ts)
       step workflows scripts/local-ci check-workflows
+      step binaries scripts/local-ci check-binaries
       step versions scripts/check-versions.sh
       step ts-install bash -c 'cd ts && pnpm install --frozen-lockfile'
       step ts-typecheck bash -c 'cd ts && pnpm exec tsc --noEmit'
